@@ -16,25 +16,26 @@
     </header>
 
     <main>
-        <div class="container-imc-info">
-            <h2>Oque é IMC?</h2>
-            <p>
-                O IMC (Índice de Massa Corporal) é uma medida usada para avaliar se uma pessoa está com o peso adequado
-                em relação à sua altura.
-            </p>
-        </div>
+        <div class="container-texts">
+            <div class="container-imc-info">
+                <h2>Oque é IMC?</h2>
+                <p>
+                    O IMC (Índice de Massa Corporal) é uma medida usada para avaliar se uma pessoa está com o peso
+                    adequado
+                    em relação à sua altura.
+                </p>
+            </div>
 
-        <div class="container-calc-imc-info">
-            <div class="calc-imc-info-text">
+            <div class="container-calc-imc-info">
                 <h2>Como é calculado o IMC?</h2>
                 <p>
                     O IMC é calculado dividindo-se o peso em quilogramas (kg) pelo quadrado da altura em metros (m)²
                 </p>
             </div>
-            <img src="./assets/img-imc-calc.png" alt="">
         </div>
 
-        <img class="img-table-imc" src="./assets/imc-table-info.jpg" alt="">
+        <img class="img-calc-imc" src="./assets/img-imc-calc.png" alt="imagem calculo imc">
+        <img class="img-table-imc" src="./assets/imc-table-info.jpg" alt="imagem tabela imc">
 
         <div class="container-inputs">
             <input type="number" name="" id="input-weight" placeholder="Insira seu peso (kg)">
@@ -44,7 +45,6 @@
         <span class="msg"></span>
 
         <div class="container-imc">
-
             <button type="button" class="btn-calc-imc" onclick="calcImc()">Calcular IMC</button>
             <button class="btn-clear-value" onclick="clearValue()">Limpar</button>
             <div class="container-res-imc"></div>

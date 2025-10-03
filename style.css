@@ -1,5 +1,4 @@
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
-
 * {
   margin: 0;
   padding: 0;
@@ -14,7 +13,7 @@
 }
 
 body {
-  height: 100dvh;
+  height: 100vh;
   background-color: var(--Bg-body);
   display: flex;
   align-items: center;
@@ -32,32 +31,20 @@ body {
   & main {
     background-color: var(--Bg-main);
     display: flex;
+    align-items: center;
+    justify-content: center;
     flex-direction: column;
     gap: 40px;
     padding: 20px 20px;
     border-radius: 10px;
 
-    & .container-imc-info {
+    & .container-texts {
       display: flex;
       flex-direction: column;
-      gap: 5px;
+      gap: 20px;
 
-      & h2 {
-        font-family: var(--Font-montserrat);
-      }
-
-      & p {
-        font-family: var(--Font-montserrat);
-        font-weight: 500;
-      }
-    }
-
-    & .container-calc-imc-info {
-      display: flex;
-      flex-direction: column;
-      gap: 30px;
-
-      & .calc-imc-info-text {
+      & .container-imc-info,
+      & .container-calc-imc-info {
         display: flex;
         flex-direction: column;
         gap: 5px;
@@ -71,16 +58,17 @@ body {
           font-weight: 500;
         }
       }
+    }
 
-      & img {
-        width: 200px;
-        border-radius: 10px;
-      }
+    & .img-calc-imc {
+      width: 200px;
+      border-radius: 10px;
+      align-self: center;
     }
 
     & .img-table-imc {
       align-self: center;
-      width: 600px;
+      width: 90%;
       border-radius: 10px;
     }
 
@@ -154,6 +142,40 @@ body {
 
     & p {
       font-weight: 500;
+    }
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .main-title {
+    font-size: 30px;
+  }
+
+  & main {
+    width: 375px;
+  }
+
+  & .container-imc-info,
+  & .container-calc-imc-info {
+    h2 {
+      font-size: 18px;
+    }
+    p {
+      font-size: 15px;
+    }
+  }
+
+  .container-inputs {
+    #input-weight,
+    #input-height {
+      width: 150px;
+    }
+  }
+
+  .container-imc {
+    .btn-calc-imc,
+    .btn-clear-value {
+      width: 100px;
     }
   }
 }
