@@ -1,0 +1,159 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --Font-montserrat: "Montserrat", sans-serif;
+  --Bg-body: #b87c4c;
+  --Bg-main: #f1efec;
+  --Hover-btn: #ccc;
+}
+
+body {
+  height: 100dvh;
+  background-color: var(--Bg-body);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+
+  & header {
+    & h1 {
+      font-family: var(--Font-montserrat);
+      font-weight: 800;
+      font-size: 40px;
+    }
+  }
+
+  & main {
+    background-color: var(--Bg-main);
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 20px 20px;
+    border-radius: 10px;
+
+    & .container-imc-info {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+
+      & h2 {
+        font-family: var(--Font-montserrat);
+      }
+
+      & p {
+        font-family: var(--Font-montserrat);
+        font-weight: 500;
+      }
+    }
+
+    & .container-calc-imc-info {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+
+      & .calc-imc-info-text {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        & h2 {
+          font-family: var(--Font-montserrat);
+        }
+
+        & p {
+          font-family: var(--Font-montserrat);
+          font-weight: 500;
+        }
+      }
+
+      & img {
+        width: 200px;
+        border-radius: 10px;
+      }
+    }
+
+    & .img-table-imc {
+      align-self: center;
+      width: 600px;
+      border-radius: 10px;
+    }
+
+    & .container-inputs {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 25px;
+
+      & input {
+        width: 250px;
+        height: 40px;
+        text-align: center;
+        border: 1px solid black;
+        border-radius: 10px;
+      }
+
+      & input::-webkit-inner-spin-button,
+      & input::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+      }
+    }
+
+    & span {
+      display: none;
+      align-self: center;
+      font-family: var(--Font-montserrat);
+      font-weight: 500;
+    }
+
+    & .container-imc {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+
+      & button {
+        align-self: center;
+        width: 200px;
+        height: 40px;
+        font-family: var(--Font-montserrat);
+        font-weight: 700;
+        color: black;
+        border: 1px solid black;
+        border-radius: 10px;
+        cursor: pointer;
+      }
+
+      & button:hover {
+        background-color: var(--Hover-btn);
+        transition: 0.3s;
+      }
+
+      & .container-res-imc {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        background-color: white;
+        width: 60px;
+        height: 40px;
+        border: 1px solid black;
+        border-radius: 10px;
+      }
+    }
+  }
+
+  & footer {
+    display: flex;
+    gap: 5px;
+
+    & p {
+      font-weight: 500;
+    }
+  }
+}
